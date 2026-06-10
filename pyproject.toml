@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dymo-airprint-bridge"
+version = "0.1.0"
+description = "Windows AirPrint/IPP bridge for a DYMO LabelWriter 4XL"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+keywords = ["dymo", "airprint", "ipp", "windows", "labelwriter", "bonjour"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Win32 (MS Windows)",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Printing",
+  "Topic :: System :: Networking",
+]
+dependencies = [
+  "Pillow>=10.4",
+  "PyMuPDF>=1.24",
+  "pywin32>=306; platform_system == 'Windows'",
+  "zeroconf>=0.132",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2",
+]
+
+[project.scripts]
+dymo-airprint = "airprint_dymo.cli:main"
+
+
+[tool.setuptools.packages.find]
+where = ["src"]

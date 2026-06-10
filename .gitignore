@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+config.json
+logs/
+spool/
+*.mobileconfig
+
+.mypy_cache/
+.ruff_cache/
+dist/
+build/

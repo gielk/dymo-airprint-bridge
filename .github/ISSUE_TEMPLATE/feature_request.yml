@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement or compatibility enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What change would help?
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer model, if relevant
+      placeholder: "DYMO LabelWriter 4XL"
+    validations:
+      required: false
+

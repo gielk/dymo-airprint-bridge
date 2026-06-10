@@ -1,0 +1,74 @@
+name: Bug report
+description: Report a problem with discovery, printing, rendering, or setup.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please remove or redact any real shipping labels before uploading files.
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      placeholder: "Python 3.13.1"
+    validations:
+      required: true
+  - type: input
+    id: printer-model
+    attributes:
+      label: Printer model
+      placeholder: "DYMO LabelWriter 4XL"
+    validations:
+      required: true
+  - type: input
+    id: label-size
+    attributes:
+      label: Label size
+      placeholder: "6.28 x 4.11 in"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client device
+      options:
+        - macOS
+        - iPhone / iPad
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network path
+      options:
+        - Same LAN
+        - Tailscale / VPN
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Paste relevant lines from logs/bridge.log and doctor output.
+      render: text
+    validations:
+      required: false
+

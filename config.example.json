@@ -1,0 +1,22 @@
+{
+  "printer_name": "DYMO LabelWriter 4XL",
+  "advertised_name": "DYMO LabelWriter 4XL",
+  "listen_host": "0.0.0.0",
+  "port": 8631,
+  "label_width_in": 6.28,
+  "label_height_in": 4.11,
+  "dpi": 300,
+  "media_name": "custom_6.28x4.11in",
+  "spool_dir": "spool",
+  "log_dir": "logs",
+  "mdns": true,
+  "print_rotation": "auto",
+  "scale_mode": "fit",
+  "supported_formats": [
+    "application/pdf",
+    "image/png",
+    "image/jpeg",
+    "image/urf",
+    "application/octet-stream"
+  ]
+}
